@@ -1,0 +1,100 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-review-both-existing-draft-sites-and-merge-the-best-ideas-into-a-single-cohesive-she-bloomz-landing-page-design-in-this-codebase-https-magic-yellow-5lv-draft-caffeine-xyz-caffeineadmintoken-f97d5e66320077f544cdc61982263a11c692ef266336b4787da7a58bbf420010-and-https-familiar-turquoise-k2u-draft-caffeine-xyz-consolidate-any-duplicated-competing-patterns-into-one-consistent-design-system-layout-spacing-typography-buttons-cards-section-transitions-while-keeping-the-existing-sections-hero-cause-gap-story-collections-preview-contact-footer-and-brand-messaging-intact",
+      "featureTitle": "Review both existing draft sites and merge the best ideas into a single cohesive She Bloomz landing page design in this codebase: https://magic-yellow-5lv-draft.caffeine.xyz/#caffeineAdminToken=f97d5e66320077f544cdc61982263a11c692ef266336b4787da7a58bbf420010 and https://familiar-turquoise-k2u-draft.caffeine.xyz/ . Consolidate any duplicated/competing patterns into one consistent design system (layout, spacing, typography, buttons, cards, section transitions) while keeping the existing sections (Hero, Cause/Gap/Story, Collections preview, Contact, Footer) and brand messaging intact.",
+      "files": [
+        "frontend/src/components/landing/Footer.tsx",
+        "frontend/src/components/landing/Header.tsx",
+        "frontend/src/components/landing/LandingPage.tsx",
+        "frontend/src/components/landing/SectionHeading.tsx",
+        "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+        "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+        "frontend/src/components/landing/sections/ContactSection.tsx",
+        "frontend/src/components/landing/sections/HeroSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-refine-the-overall-landing-page-flow-to-feel-more-premium-and-editorial-improve-section-spacing-rhythm-and-transitions-between-hero-messaging-collections-contact-so-the-page-feels-intentionally-composed-after-merging-ideas-from-both-drafts",
+      "featureTitle": "Refine the overall landing-page flow to feel more premium and editorial: improve section spacing, rhythm, and transitions between Hero → Messaging → Collections → Contact so the page feels intentionally composed after merging ideas from both drafts.",
+      "files": [
+        "frontend/src/components/landing/LandingPage.tsx",
+        "frontend/src/components/landing/SectionDivider.tsx",
+        "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+        "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+        "frontend/src/components/landing/sections/ContactSection.tsx",
+        "frontend/src/components/landing/sections/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-unify-and-polish-interactions-micro-animations-across-the-page-hover-states-focus-states-scroll-to-section-behavior-mobile-menu-open-close-subtle-reveal-transition-effects-based-on-the-best-interaction-ideas-from-both-drafts-while-keeping-performance-smooth",
+      "featureTitle": "Unify and polish interactions/micro-animations across the page (hover states, focus states, scroll-to-section behavior, mobile menu open/close, subtle reveal/transition effects) based on the best interaction ideas from both drafts, while keeping performance smooth.",
+      "files": [
+        "frontend/src/components/landing/Header.tsx",
+        "frontend/src/components/landing/Reveal.tsx",
+        "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+        "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+        "frontend/src/components/landing/sections/ContactSection.tsx",
+        "frontend/src/components/landing/sections/HeroSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-the-merged-final-page-remains-accessible-and-production-clean-verify-contrast-readability-keyboard-navigation-and-remove-any-leftover-draft-only-artifacts-while-keeping-all-user-facing-text-in-english",
+      "featureTitle": "Ensure the merged final page remains accessible and production-clean: verify contrast/readability, keyboard navigation, and remove any leftover draft-only artifacts while keeping all user-facing text in English.",
+      "files": [
+        "frontend/src/components/landing/Header.tsx",
+        "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+        "frontend/src/components/landing/sections/ContactSection.tsx",
+        "frontend/src/components/landing/sections/HeroSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

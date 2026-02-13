@@ -1,0 +1,39 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T12:07:30.497Z",
+  "summary": "Diff implements a unified single-page landing composition under frontend/src/components/landing with consistent typography/colors, smooth section dividers, anchor navigation (Home/Our Story/Collections/Connect), polished interactions (hover/focus, smooth scroll, mobile sheet menu close-on-nav), subtle reveal animations with reduced-motion support, and accessibility improvements. No evidence of admin token rendering is present in the shown changes.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Added/changed footer attribution text linking to caffeine.ai (“Built with … using caffeine.ai”), which is not explicitly requested in the BuildRequest and introduces additional user-facing content.",
+      "reason": "BuildRequest does not ask to add platform attribution; this is new visible UI content per diff.",
+      "evidence": [
+        "frontend/src/components/landing/Footer.tsx"
+      ]
+    },
+    {
+      "description": "Introduced a placeholder hook file for future React Query hooks (useQueries.ts), which is not requested by the landing-page merge requirements.",
+      "reason": "BuildRequest scope is landing page merge/polish; adding a new placeholder hooks file is unrelated to REQ-9–REQ-12.",
+      "evidence": [
+        "frontend/src/hooks/useQueries.ts (mentioned in frontend-file-summaries.txt)"
+      ]
+    }
+  ],
+  "confidence": 0.66,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/landing/Footer.tsx",
+    "frontend/src/components/landing/Header.tsx",
+    "frontend/src/components/landing/LandingPage.tsx",
+    "frontend/src/components/landing/Reveal.tsx",
+    "frontend/src/components/landing/SectionDivider.tsx",
+    "frontend/src/components/landing/SectionHeading.tsx",
+    "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+    "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+    "frontend/src/components/landing/sections/ContactSection.tsx",
+    "frontend/src/components/landing/sections/HeroSection.tsx",
+    "frontend/src/index.css",
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "frontend/src/App.tsx": "Main application entry point that renders the LandingPage component.",
+  "frontend/src/components/landing/LandingPage.tsx": "Main landing page orchestrator that composes Header, Hero, Brand Messaging, Collections, Contact sections with SectionDividers for smooth transitions.",
+  "frontend/src/components/landing/Header.tsx": "Fixed header with logo, smooth-scroll navigation, responsive mobile Sheet menu, and enhanced accessibility with focus-visible states and ARIA labels.",
+  "frontend/src/components/landing/sections/HeroSection.tsx": "Full-screen hero section with background image, logo, tagline, supporting copy, and CTA button using shadcn Button component with Reveal animations.",
+  "frontend/src/components/landing/sections/BrandMessagingSection.tsx": "Three-column card layout presenting brand messaging (Cause, Gap, Story) with icons, pattern background overlay, SectionHeading, and Reveal animations.",
+  "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx": "Grid of four collection cards with gradient backgrounds, hover effects, keyboard focus support, SectionHeading, and Reveal animations.",
+  "frontend/src/components/landing/sections/ContactSection.tsx": "Contact form with validation, loading states, success display, enhanced accessibility (aria-invalid, aria-describedby), SectionHeading, and Reveal animations.",
+  "frontend/src/components/landing/Footer.tsx": "Footer with logo, tagline, Separator component, copyright, and caffeine.ai attribution with enhanced focus-visible accessibility.",
+  "frontend/src/lib/validation/contactForm.ts": "Client-side validation helper for contact form fields (name, email, message).",
+  "frontend/src/index.css": "Global styles with OKLCH color system, custom feminine palette, Cormorant Garamond serif and Inter sans fonts, focus-visible utilities, and reduced-motion support.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with custom colors (blush, lavender, ivory), soft shadows, fade-in animation, and serif/sans font families.",
+  "frontend/index.html": "HTML entry point with She Bloomz title, meta description with properly encoded apostrophe, and favicon links to generated assets.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future React Query hooks when backend functionality is added.",
+  "frontend/src/components/landing/SectionHeading.tsx": "Reusable section heading component with optional eyebrow, heading, description, and alignment options for consistent typography across all landing sections.",
+  "frontend/src/components/landing/SectionDivider.tsx": "Reusable section transition component with gradient, subtle, or none variants to create smooth visual flow between landing sections.",
+  "frontend/src/components/landing/Reveal.tsx": "Intersection Observer-based reveal animation component with reduced-motion support for subtle, performance-friendly entrance effects."
+}

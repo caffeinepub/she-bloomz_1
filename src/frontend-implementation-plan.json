@@ -1,0 +1,187 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "She Bloomz landing page design merge + premium polish",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Merge the two draft landing designs into one cohesive She Bloomz visual system while keeping all existing sections and header navigation anchors.",
+      "acceptanceCriteria": [
+        "The final UI presents a single, coherent visual direction (no mixed button styles/typography/shadows between sections).",
+        "The merged design is implemented in the current project (frontend/src/components/landing/*) without adding new pages/routes.",
+        "All existing sections remain present and navigable via the header: Home, Our Story, Collections, Connect.",
+        "The two provided drafts are used as inputs for design decisions (layout/section composition/finishing details), resulting in a noticeably more polished final landing experience."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/SectionHeading.tsx",
+          "operation": "create",
+          "description": "Create a reusable section heading component (eyebrow/heading/description, consistent max-width and spacing) to unify typography and layout across sections. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Adopt the unified section composition and spacing rules (consistent section wrappers, shared max-width rhythm) and wire SectionHeading into relevant sections via their internal updates (no new routes/pages). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/Header.tsx",
+          "operation": "modify",
+          "description": "Unify header styling (type scale, link styling, hover/focus states) and ensure the existing anchor nav items (Home/Our Story/Collections/Connect) remain intact; keep sticky header design consistent with the merged system. Use existing shadcn-ui components already in use (Button/Sheet) for consistent styling; do not modify ui components. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Refine hero layout, CTA styling, and typography to match the unified design system; switch ad-hoc CTA styling to the existing shadcn-ui Button for consistency (without changing ui/button). Ensure hero still scrolls to Collections. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "operation": "modify",
+          "description": "Align cards, shadows, border treatments, and section header styles with the unified design system; reuse SectionHeading for consistent editorial presentation and ensure patterned background remains tasteful/readable. Continue using existing shadcn-ui Card components (no ui/* changes). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "operation": "modify",
+          "description": "Polish collection cards to match the unified card system (consistent hover elevation, typography, spacing, and gradients) and reuse SectionHeading for consistent section intro. Continue using existing shadcn-ui Card components (no ui/* changes). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/ContactSection.tsx",
+          "operation": "modify",
+          "description": "Bring the contact form card styling, labels, and button styling into the unified design system; reuse SectionHeading for consistent section intro while keeping the existing simulated submission behavior. Continue using existing shadcn-ui Input/Textarea/Button/Card components (no ui/* changes). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/Footer.tsx",
+          "operation": "modify",
+          "description": "Update footer spacing/typography and subtle dividers to match the unified system while keeping existing messaging/attribution intact. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Tighten global typographic defaults and shared utilities used by landing sections (e.g., consistent serif/sans usage, global focus-visible defaults) to support a single design direction without touching ui components. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Refine landing-page flow to feel premium/editorial with consistent rhythm, spacing, and smooth transitions between sections.",
+      "acceptanceCriteria": [
+        "Section-to-section transitions feel smooth and intentional (consistent top/bottom padding, consistent max-widths, and no abrupt background changes).",
+        "Typography hierarchy (H1/H2/body) is consistent across all sections.",
+        "No visual regressions: content remains readable on mobile and desktop, and no section overlaps the sticky header when navigated via anchor links."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/SectionDivider.tsx",
+          "operation": "create",
+          "description": "Create an optional reusable section transition/divider component (e.g., subtle gradient, rule, or spacing block) to standardize transitions between sections without abrupt background changes. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Adjust hero bottom transition and vertical rhythm so it flows naturally into the next section; ensure spacing accommodates the sticky header and maintains readability on mobile/desktop. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "operation": "modify",
+          "description": "Standardize section padding and max-widths to align with other sections; refine patterned background blend/overlay so transitions feel intentional and readable. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "operation": "modify",
+          "description": "Unify section padding, header spacing, and grid rhythm to match the editorial flow; optionally insert/use SectionDivider patterns where needed for smoother transitions. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/ContactSection.tsx",
+          "operation": "modify",
+          "description": "Polish spacing and background transition into the contact area, keeping consistent max-width and section intro spacing; ensure anchor navigation positions content below the sticky header. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire SectionDivider between sections as needed to create a cohesive, premium section-to-section rhythm without introducing new pages/routes. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Unify interactions and micro-animations (hover/focus, smooth scroll, mobile menu behavior, subtle reveals) with smooth performance.",
+      "acceptanceCriteria": [
+        "All interactive elements (nav links, CTA, cards, form controls) have consistent hover and focus-visible styling.",
+        "Mobile menu behavior is consistent and polished (open/close, navigation closes the sheet, no layout shift).",
+        "Animations (if any) are subtle, consistent across sections, and do not cause jank on scroll."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/Reveal.tsx",
+          "operation": "create",
+          "description": "Add a small reusable reveal-on-scroll wrapper for subtle, consistent section/content entrance animations; ensure it respects prefers-reduced-motion and remains performance-friendly. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/Header.tsx",
+          "operation": "modify",
+          "description": "Unify nav item interaction styles (hover/focus-visible), ensure mobile Sheet menu closes on navigation (already present) and add any missing accessibility affordances to prevent layout shift and keep interaction polish. Continue using existing shadcn-ui Sheet/Button. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Replace custom-styled CTA button with the existing shadcn-ui Button styling pattern for consistent hover/focus states; optionally wrap key hero content in Reveal for subtle animation. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "operation": "modify",
+          "description": "Standardize card hover/focus treatments across messaging cards and optionally apply Reveal to the section header/cards for consistent micro-motion. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "operation": "modify",
+          "description": "Ensure collection cards have consistent hover/focus-visible styling (including keyboard focus) and optionally apply Reveal for subtle entrance effects without scroll jank. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/ContactSection.tsx",
+          "operation": "modify",
+          "description": "Ensure form controls and submit button have consistent focus-visible and disabled/loading interaction styling; optionally apply Reveal to the section intro/card for consistent motion. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add/adjust shared interaction utilities (e.g., consistent focus-visible ring, transition timing defaults) and reduced-motion handling used by Reveal/interactive elements. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Ensure the merged landing page is accessible and production-clean (contrast, keyboard nav, English-only text, no draft artifacts).",
+      "acceptanceCriteria": [
+        "Keyboard-only users can navigate header links and the contact form with visible focus indicators.",
+        "Text contrast remains readable on the hero background and patterned messaging background.",
+        "No admin token or preview-only data is rendered anywhere in the UI."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/Header.tsx",
+          "operation": "modify",
+          "description": "Improve keyboard accessibility: ensure all nav controls are proper buttons/links with visible focus styles, add appropriate aria-labels where needed, and verify anchor scrolling does not hide content behind the sticky header. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/ContactSection.tsx",
+          "operation": "modify",
+          "description": "Improve form accessibility: ensure inputs/textareas expose validation states (e.g., aria-invalid), errors are associated for screen readers, and focus indicators are clearly visible; keep all user-facing copy in English. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Validate and adjust hero overlay/typography for readable contrast on top of frontend/public/assets/generated/shebloomz-hero-bg.dim_1920x1080.png, including in mobile breakpoints; ensure decorative imagery remains appropriately marked (empty alt where decorative). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "operation": "modify",
+          "description": "Validate and adjust patterned background readability/contrast for text on top of frontend/public/assets/generated/shebloomz-pattern.dim_1024x1024.png (e.g., overlay strength/blend) to meet accessibility expectations while preserving the premium aesthetic. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add global accessibility polish: consistent focus-visible styles, ensure default text rendering is legible, and avoid any draft-only artifacts in base styles; confirm no admin token or preview-only data is surfaced via CSS/content. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

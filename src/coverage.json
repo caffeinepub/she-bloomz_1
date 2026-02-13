@@ -1,0 +1,127 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T12:07:30.500Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 4,
+    "implemented": 4,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Refine the overall landing-page flow to feel more premium and editorial: improve section spacing, rhythm, and transitions between Hero → Messaging → Collections → Contact so the page feels intentionally composed after merging ideas from both drafts.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/landing/SectionDivider.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/components/landing/LandingPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/landing/SectionDivider.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/components/landing/LandingPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Unify and polish interactions/micro-animations across the page (hover states, focus states, scroll-to-section behavior, mobile menu open/close, subtle reveal/transition effects) based on the best interaction ideas from both drafts, while keeping performance smooth.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/landing/Reveal.tsx",
+          "frontend/src/components/landing/Header.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/landing/Reveal.tsx",
+          "frontend/src/components/landing/Header.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Ensure the merged final page remains accessible and production-clean: verify contrast/readability, keyboard navigation, and remove any leftover draft-only artifacts while keeping all user-facing text in English.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/landing/Header.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/landing/Header.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Review both existing draft sites and merge the best ideas into a single cohesive She Bloomz landing page design in this codebase: https://magic-yellow-5lv-draft.caffeine.xyz/#caffeineAdminToken=f97d5e66320077f544cdc61982263a11c692ef266336b4787da7a58bbf420010 and https://familiar-turquoise-k2u-draft.caffeine.xyz/ . Consolidate any duplicated/competing patterns into one consistent design system (layout, spacing, typography, buttons, cards, section transitions) while keeping the existing sections (Hero, Cause/Gap/Story, Collections preview, Contact, Footer) and brand messaging intact.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/landing/SectionHeading.tsx",
+          "frontend/src/components/landing/LandingPage.tsx",
+          "frontend/src/components/landing/Header.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/components/landing/Footer.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/landing/SectionHeading.tsx",
+          "frontend/src/components/landing/LandingPage.tsx",
+          "frontend/src/components/landing/Header.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx",
+          "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+          "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+          "frontend/src/components/landing/sections/ContactSection.tsx",
+          "frontend/src/components/landing/Footer.tsx",
+          "frontend/src/index.css"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/landing/Footer.tsx",
+    "frontend/src/components/landing/Header.tsx",
+    "frontend/src/components/landing/LandingPage.tsx",
+    "frontend/src/components/landing/Reveal.tsx",
+    "frontend/src/components/landing/SectionDivider.tsx",
+    "frontend/src/components/landing/SectionHeading.tsx",
+    "frontend/src/components/landing/sections/BrandMessagingSection.tsx",
+    "frontend/src/components/landing/sections/CollectionsPreviewSection.tsx",
+    "frontend/src/components/landing/sections/ContactSection.tsx",
+    "frontend/src/components/landing/sections/HeroSection.tsx",
+    "frontend/src/index.css",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

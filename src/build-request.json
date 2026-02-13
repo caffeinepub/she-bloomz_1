@@ -1,0 +1,94 @@
+{
+  "kind": "build_request",
+  "title": "Merge the two She Bloomz draft sites into one cohesive, more beautiful landing page",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Review both existing draft sites and merge the best ideas into a single cohesive She Bloomz landing page design in this codebase: https://magic-yellow-5lv-draft.caffeine.xyz/#caffeineAdminToken=f97d5e66320077f544cdc61982263a11c692ef266336b4787da7a58bbf420010 and https://familiar-turquoise-k2u-draft.caffeine.xyz/ . Consolidate any duplicated/competing patterns into one consistent design system (layout, spacing, typography, buttons, cards, section transitions) while keeping the existing sections (Hero, Cause/Gap/Story, Collections preview, Contact, Footer) and brand messaging intact.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "https://magic-yellow-5lv-draft.caffeine.xyz/#caffeineAdminToken=f97d5e66320077f544cdc61982263a11c692ef266336b4787da7a58bbf420010\n\nhttps://familiar-turquoise-k2u-draft.caffeine.xyz/\n\nCan you merge both the ides and then create one beautiful one"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The final UI presents a single, coherent visual direction (no mixed button styles/typography/shadows between sections).",
+        "The merged design is implemented in the current project (frontend/src/components/landing/*) without adding new pages/routes.",
+        "All existing sections remain present and navigable via the header: Home, Our Story, Collections, Connect.",
+        "The two provided drafts are used as inputs for design decisions (layout/section composition/finishing details), resulting in a noticeably more polished final landing experience."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Refine the overall landing-page flow to feel more premium and editorial: improve section spacing, rhythm, and transitions between Hero → Messaging → Collections → Contact so the page feels intentionally composed after merging ideas from both drafts.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Can you merge both the ides and then create one beautiful one"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section-to-section transitions feel smooth and intentional (consistent top/bottom padding, consistent max-widths, and no abrupt background changes).",
+        "Typography hierarchy (H1/H2/body) is consistent across all sections.",
+        "No visual regressions: content remains readable on mobile and desktop, and no section overlaps the sticky header when navigated via anchor links."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Unify and polish interactions/micro-animations across the page (hover states, focus states, scroll-to-section behavior, mobile menu open/close, subtle reveal/transition effects) based on the best interaction ideas from both drafts, while keeping performance smooth.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "merge both the ides"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All interactive elements (nav links, CTA, cards, form controls) have consistent hover and focus-visible styling.",
+        "Mobile menu behavior is consistent and polished (open/close, navigation closes the sheet, no layout shift).",
+        "Animations (if any) are subtle, consistent across sections, and do not cause jank on scroll."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Ensure the merged final page remains accessible and production-clean: verify contrast/readability, keyboard navigation, and remove any leftover draft-only artifacts while keeping all user-facing text in English.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "create one beautiful one"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Keyboard-only users can navigate header links and the contact form with visible focus indicators.",
+        "Text contrast remains readable on the hero background and patterned messaging background.",
+        "No admin token or preview-only data is rendered anywhere in the UI."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui (compose existing UI components instead).",
+    "Do not modify immutable hook files: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx.",
+    "Do not hardcode or display the provided #caffeineAdminToken value anywhere in the rendered UI."
+  ],
+  "nonGoals": [
+    "Add full e-commerce (product listings, cart, checkout).",
+    "Add third-party authentication providers (only Internet Identity is supported).",
+    "Add backend persistence for contact submissions (keep current demo/simulated behavior unless explicitly requested)."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
